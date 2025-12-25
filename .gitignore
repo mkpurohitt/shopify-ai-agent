@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+.base_envs
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Rails
+rails-backend/log/
+rails-backend/tmp/
+rails-backend/db/*.sqlite3
+rails-backend/storage/
+rails-backend/node_modules/
+rails-backend/public/system
+rails-backend/public/assets
+rails-backend/coverage/
+
+# OS specific files
+.DS_Store
+Thumbs.db
